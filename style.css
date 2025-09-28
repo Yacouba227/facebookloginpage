@@ -1,0 +1,246 @@
+:root {
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+}
+
+
+body.facebook {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #e9ebee;
+  padding: 24px;
+  color: #1c1e21;
+}
+
+.facebook .brand {
+  display: none;
+  background: #1877f2;
+  color: white;
+  border-radius: 8px;
+  padding: 32px;
+  width:58%;
+}
+
+.facebook .btn.login {
+  background: #1778f2;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 6px;
+}
+
+.facebook .btn.signup {
+  background: #42b72a;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 6px;
+  font-size: 18px;
+  font-weight: bold;
+  width: 100%;
+  margin-top: 20px;
+}
+
+.facebook .card {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  width: 400px; /* Adjust card width for better form fit */
+}
+
+.facebook .signup-top {
+  text-align: center;
+  margin-bottom: 20px;
+  border-bottom: 1px solid #dadde1;
+  padding-bottom: 15px;
+}
+
+.facebook .signup-top h2 {
+  font-size: 24px;
+  margin-bottom: 5px;
+}
+
+.facebook .signup-top .small {
+  color: #606770;
+  font-size: 15px;
+}
+
+.facebook .name-fields {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.facebook .name-fields input {
+  flex: 1;
+}
+
+.facebook input[type="text"],
+.facebook input[type="password"],
+.facebook input[type="email"] {
+  width: 93%;
+  padding: 12px;
+  margin-bottom: 10px;
+  border: 1px solid #dddfe2;
+  border-radius: 6px;
+  font-size: 17px;
+}
+
+.facebook input::placeholder {
+  color: #8a8d91;
+}
+
+.facebook .label-small {
+  font-size: 12px;
+  color: #606770;
+  margin-bottom: 5px;
+  display: block;
+}
+
+.facebook .birthday-section,
+.facebook .gender-section {
+  margin-top: 15px;
+}
+
+.facebook .birthday-inputs {
+  display: flex;
+  gap: 10px;
+}
+
+.facebook .birthday-inputs select {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #dddfe2;
+  border-radius: 6px;
+  font-size: 16px;
+  background-color: #f5f6f7;
+}
+
+.facebook .gender-options {
+  display: flex;
+  gap: 10px;
+  margin-top: 5px;
+}
+
+.facebook .gender-radio {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  border: 1px solid #dddfe2;
+  border-radius: 6px;
+  padding: 10px;
+  font-size: 15px;
+  color: #1c1e21;
+  cursor: pointer;
+}
+
+.facebook .gender-radio input[type="radio"] {
+  margin-right: 8px;
+  margin-bottom: 0;
+  width: auto;
+}
+
+.facebook .terms-small {
+  font-size: 13px;
+  color: #606770;
+  margin-top: 15px;
+  line-height: 1.3;
+}
+
+.facebook .terms-small .link {
+  color: #1877f2;
+  text-decoration: none;
+}
+
+.facebook .terms-small .link:hover {
+  text-decoration: underline;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .facebook .frame {
+    flex-direction: column;
+    padding: 15px;
+  }
+
+  .facebook .brand {
+    width: 100%;
+    margin-bottom: 20px;
+    padding: 20px;
+    text-align: center;
+  }
+
+  .facebook .brand h1 {
+    font-size: 40px;
+  }
+
+  .facebook .brand p {
+    font-size: 16px;
+  }
+
+  .facebook .card {
+    width: 100%;
+    max-width: 350px;
+    padding: 15px;
+  }
+
+  .facebook .name-fields {
+    flex-direction: column;
+    gap: 0;
+  }
+
+  .facebook .birthday-inputs {
+    flex-direction: column;
+    gap: 5px;
+  }
+
+  .facebook .gender-options {
+    flex-wrap: wrap;
+    gap: 5px;
+  }
+
+  .facebook .gender-radio {
+    flex: none;
+    width: calc(50% - 5px);
+  }
+}
+
+@media (max-width: 480px) {
+  body.facebook {
+  padding: 0;
+}
+  .facebook .brand h1 {
+    font-size: 35px;
+  }
+
+  .facebook .brand p {
+    font-size: 14px;
+  }
+
+  .facebook .signup-top h2 {
+    font-size: 20px;
+  }
+
+  .facebook input[type="text"],
+  .facebook input[type="password"],
+  .facebook input[type="email"] {
+    font-size: 15px;
+    padding: 10px;
+  }
+
+  .facebook .birthday-inputs select,
+  .facebook .gender-radio {
+    font-size: 14px;
+    padding: 8px;
+  }
+
+  .facebook .btn.signup {
+    font-size: 16px;
+    padding: 10px;
+  }
+
+  .facebook .terms-small {
+    font-size: 11px;
+  }
+}
